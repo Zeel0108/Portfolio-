@@ -24,7 +24,7 @@ export interface Project {
 export interface GraphicItem {
   id: string;
   title: string;
-  category: 'Posters' | 'Branding' | 'Digital Marketing' | 'Billboards';
+  category: 'Posters' | 'Branding' | 'Digital Marketing' | 'Billboards' | 'Logos';
   description: string;
   image: string;
   tags: string[];
@@ -73,13 +73,14 @@ export const PERSONAL_INFO = {
   tagline: "I design digital experiences where creativity meets technology.",
   shortBio: "I create visual experiences, user interfaces and digital solutions that connect creativity with technology.",
   longBio: "I'm Zeel Golakiya, a Graphic Designer and UI Designer with a technical background in Computer Applications. I enjoy combining design thinking, visual communication and technology to create engaging digital experiences, responsive websites and useful interfaces.",
-  email: "zeelgolakiya05@gmail.com",
+  email: "zeelgolakiya23@gmail.com",
   phone: "+91 9512801139",
+  phoneSecondary: "+971 50 634 6023",
   location: "Gujarat, India",
   socials: {
     linkedin: "https://www.linkedin.com/in/zeel-golakiya-267b71260/",
     github: "https://github.com/Zeel0108",
-    email: "mailto:zeelgolakiya05@gmail.com"
+    email: "mailto:zeelgolakiya23@gmail.com"
   }
 };
 
@@ -197,6 +198,54 @@ export const PROJECTS: Project[] = [
 ];
 
 export const GRAPHIC_DESIGNS: GraphicItem[] = [
+  {
+    id: "ig1",
+    title: "Borcelle Luxury Perfume Campaign",
+    category: "Digital Marketing",
+    description: "A premium perfume Instagram ad with dramatic lighting, luxury typography, and a strong promotional call to action.",
+    image: "/graphics/instagram-posts/perfume-ad.png",
+    tags: ["Instagram Ad", "Luxury", "Product Campaign"]
+  },
+  {
+    id: "ig2",
+    title: "Modern House for Rent",
+    category: "Digital Marketing",
+    description: "A modern real-estate social post combining property photography, rental highlights, and a clear lead-generation CTA.",
+    image: "/graphics/instagram-posts/modern-house-for-rent.png",
+    tags: ["Real Estate", "Social Media", "Advertising"]
+  },
+  {
+    id: "ig3",
+    title: "House for Rent Property Listing",
+    category: "Digital Marketing",
+    description: "A bold property rental creative featuring an organized facilities list, pricing emphasis, and prominent contact information.",
+    image: "/graphics/instagram-posts/house-for-rent-ad.png",
+    tags: ["Real Estate", "Property Ad", "Lead Generation"]
+  },
+  {
+    id: "ig4",
+    title: "AIESEC Peace and Fulfillment Campaign",
+    category: "Digital Marketing",
+    description: "A vibrant youth exchange campaign post with expressive typography, layered imagery, and an energetic blue-sky visual style.",
+    image: "/graphics/instagram-posts/aiesec-peace-ad.png",
+    tags: ["Campaign Design", "Typography", "Youth Marketing"]
+  },
+  {
+    id: "logo1",
+    title: "Liceria & Co. Building Success",
+    category: "Logos",
+    description: "A refined corporate logo concept for a building and construction brand, combining architectural forms with a strong monochrome identity.",
+    image: "/graphics/logos/liceria-and-co.png",
+    tags: ["Logo Design", "Corporate", "Architecture"]
+  },
+  {
+    id: "logo2",
+    title: "Mock & Proper Brand Mark",
+    category: "Logos",
+    description: "An elegant hospitality and bar logo with gold detailing, signature monogram typography, and a premium circular badge.",
+    image: "/graphics/logos/mock-and-proper.png",
+    tags: ["Logo Design", "Hospitality", "Monogram"]
+  },
   {
     id: "g1",
     title: "Minimalist Typographic Poster Series",

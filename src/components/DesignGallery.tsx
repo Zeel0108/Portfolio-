@@ -8,7 +8,7 @@ export const DesignGallery: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>('All');
   const [selectedItem, setSelectedItem] = useState<GraphicItem | null>(null);
 
-  const categories = ['All', 'Posters', 'Branding', 'Digital Marketing', 'Billboards'];
+  const categories = ['All', 'Logos', 'Posters', 'Branding', 'Digital Marketing', 'Billboards'];
 
   const filteredDesigns = activeCategory === 'All'
     ? GRAPHIC_DESIGNS

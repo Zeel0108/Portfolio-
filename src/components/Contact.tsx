@@ -86,9 +86,14 @@ export const Contact: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-[11px] font-mono text-[#71717A] uppercase block">Phone / WhatsApp</span>
-                    <a href={`tel:${PERSONAL_INFO.phone}`} className="font-display font-bold text-white text-base hover:text-[#3B82F6] transition-colors">
-                      {PERSONAL_INFO.phone}
-                    </a>
+                    <div className="flex flex-col">
+                      <a href={`tel:${PERSONAL_INFO.phone.replace(/\s/g, '')}`} className="font-display font-bold text-white text-base hover:text-[#3B82F6] transition-colors">
+                        {PERSONAL_INFO.phone}
+                      </a>
+                      <a href={`tel:${PERSONAL_INFO.phoneSecondary.replace(/\s/g, '')}`} className="font-display font-bold text-white text-base hover:text-[#3B82F6] transition-colors">
+                        {PERSONAL_INFO.phoneSecondary}
+                      </a>
+                    </div>
                   </div>
                 </div>
 
